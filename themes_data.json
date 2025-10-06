@@ -1,0 +1,2566 @@
+[
+  {
+    "name": "humza",
+    "features": {
+      "git": true,
+      "username": true,
+      "directory": true
+    },
+    "colors": [
+      "red",
+      "green"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "3den",
+    "features": {
+      "git": true,
+      "ruby": true,
+      "time": true,
+      "username": true,
+      "hostname": true,
+      "directory": true
+    },
+    "colors": [
+      "white",
+      "cyan",
+      "green"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "candy-kingdom",
+    "features": {
+      "git": true,
+      "time": true,
+      "username": true,
+      "hostname": true,
+      "exit_code": true,
+      "directory": true,
+      "battery": true,
+      "mercurial": true
+    },
+    "colors": [
+      "orange",
+      "green",
+      "magenta",
+      "black",
+      "yellow",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "lambda",
+    "features": {
+      "git": true,
+      "directory": true
+    },
+    "colors": [
+      "green"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "oldgallois",
+    "features": {
+      "git": true,
+      "ruby": true,
+      "directory": true
+    },
+    "colors": [
+      "red",
+      "cyan",
+      "green"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "trapd00r",
+    "features": {
+      "git": true,
+      "username": true,
+      "hostname": true,
+      "exit_code": true,
+      "directory": true
+    },
+    "colors": [
+      "cyan",
+      "166",
+      "black",
+      "yellow",
+      "186",
+      "208",
+      "184",
+      "202",
+      "1",
+      "191",
+      "5",
+      "065",
+      "185",
+      "214",
+      "blue",
+      "3",
+      "221",
+      "172",
+      "192",
+      "226",
+      "178",
+      "220",
+      "190",
+      "2",
+      "222",
+      "228",
+      "227"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "jonathan",
+    "features": {
+      "git": true,
+      "virtualenv": true,
+      "ruby": true,
+      "time": true,
+      "username": true,
+      "hostname": true,
+      "exit_code": true,
+      "directory": true
+    },
+    "colors": [
+      "cyan",
+      "green",
+      "magenta",
+      "yellow",
+      "blue",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": true,
+    "right_prompt": true
+  },
+  {
+    "name": "mortalscumbag",
+    "features": {
+      "git": true,
+      "username": true,
+      "hostname": true,
+      "exit_code": true,
+      "directory": true
+    },
+    "colors": [
+      "white",
+      "green",
+      "magenta",
+      "yellow",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "smt",
+    "features": {
+      "git": true,
+      "time": true,
+      "hostname": true,
+      "directory": true
+    },
+    "colors": [
+      "cyan",
+      "green",
+      "magenta",
+      "yellow",
+      "blue",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "rixius",
+    "features": {
+      "git": true,
+      "time": true,
+      "username": true,
+      "directory": true
+    },
+    "colors": [
+      "magenta",
+      "white",
+      "red",
+      "green"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "candy",
+    "features": {
+      "git": true,
+      "time": true,
+      "username": true,
+      "hostname": true,
+      "directory": true
+    },
+    "colors": [
+      "blue",
+      "white",
+      "red",
+      "green"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "cloud",
+    "features": {
+      "git": true,
+      "directory": true
+    },
+    "colors": [
+      "blue",
+      "yellow",
+      "cyan",
+      "green"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "zhann",
+    "features": {
+      "git": true,
+      "directory": true,
+      "svn": true
+    },
+    "colors": [
+      "1",
+      "11",
+      "green",
+      "magenta",
+      "yellow",
+      "blue",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "peepcode",
+    "features": {
+      "git": true,
+      "virtualenv": true,
+      "ruby": true,
+      "directory": true
+    },
+    "colors": [
+      "white",
+      "red",
+      "grey",
+      "green"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "wedisagree",
+    "features": {
+      "git": true,
+      "ruby": true,
+      "time": true,
+      "directory": true
+    },
+    "colors": [
+      "cyan",
+      "green",
+      "magenta",
+      "yellow",
+      "blue",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "afowler",
+    "features": {
+      "git": true,
+      "hostname": true,
+      "exit_code": true,
+      "mercurial": true
+    },
+    "colors": [
+      "green",
+      "magenta",
+      "yellow",
+      "blue",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "jbergantine",
+    "features": {
+      "git": true,
+      "directory": true
+    },
+    "colors": [
+      "white",
+      "cyan",
+      "green",
+      "yellow",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "nicoulaj",
+    "features": {
+      "git": true,
+      "username": true,
+      "hostname": true,
+      "directory": true
+    },
+    "colors": [
+      "071",
+      "242",
+      "124"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "fwalch",
+    "features": {
+      "git": true,
+      "directory": true
+    },
+    "colors": [
+      "cyan",
+      "green",
+      "yellow",
+      "blue",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "eastwood",
+    "features": {
+      "git": true,
+      "ruby": true,
+      "directory": true
+    },
+    "colors": [
+      "red",
+      "yellow",
+      "cyan",
+      "green"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "mrtazz",
+    "features": {
+      "git": true,
+      "hostname": true,
+      "directory": true
+    },
+    "colors": [
+      "yellow",
+      "red",
+      "cyan",
+      "green"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "skaro",
+    "features": {
+      "git": true
+    },
+    "colors": [
+      "cyan",
+      "green",
+      "yellow",
+      "blue",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "juanghurtado",
+    "features": {
+      "git": true,
+      "username": true,
+      "hostname": true,
+      "directory": true
+    },
+    "colors": [
+      "white",
+      "green",
+      "yellow",
+      "blue",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "fishy",
+    "features": {
+      "git": true,
+      "username": true,
+      "hostname": true,
+      "exit_code": true,
+      "directory": true
+    },
+    "colors": [
+      "cyan",
+      "green",
+      "magenta",
+      "yellow",
+      "blue",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "jaischeema",
+    "features": {
+      "git": true,
+      "ruby": true,
+      "hostname": true,
+      "directory": true
+    },
+    "colors": [
+      "green",
+      "magenta",
+      "yellow",
+      "blue",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "mlh",
+    "features": {
+      "git": true,
+      "time": true,
+      "username": true,
+      "hostname": true,
+      "exit_code": true
+    },
+    "colors": [
+      "001",
+      "220",
+      "033"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "tjkirch",
+    "features": {
+      "git": true,
+      "username": true,
+      "hostname": true,
+      "directory": true
+    },
+    "colors": [
+      "green",
+      "magenta",
+      "yellow",
+      "blue",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "ys",
+    "features": {
+      "git": true,
+      "virtualenv": true,
+      "username": true,
+      "hostname": true,
+      "exit_code": true,
+      "directory": true,
+      "mercurial": true,
+      "svn": true
+    },
+    "colors": [
+      "cyan",
+      "green",
+      "black",
+      "yellow",
+      "blue",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "aussiegeek",
+    "features": {
+      "git": true,
+      "ruby": true,
+      "time": true,
+      "username": true,
+      "hostname": true,
+      "directory": true
+    },
+    "colors": [
+      "yellow",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "xiong-chiamiov",
+    "features": {
+      "time": true,
+      "username": true,
+      "hostname": true,
+      "directory": true
+    },
+    "colors": [],
+    "special_chars": true,
+    "multiline": true
+  },
+  {
+    "name": "pygmalion",
+    "features": {
+      "git": true,
+      "username": true,
+      "hostname": true
+    },
+    "colors": [
+      "cyan",
+      "green",
+      "magenta",
+      "yellow",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "dogenpunk",
+    "features": {
+      "git": true,
+      "time": true,
+      "hostname": true,
+      "directory": true
+    },
+    "colors": [
+      "white",
+      "cyan",
+      "green",
+      "magenta",
+      "black",
+      "yellow",
+      "blue",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "pmcgee",
+    "features": {
+      "git": true,
+      "username": true,
+      "hostname": true,
+      "directory": true
+    },
+    "colors": [
+      "white",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "kennethreitz",
+    "features": {
+      "git": true,
+      "virtualenv": true,
+      "exit_code": true,
+      "directory": true
+    },
+    "colors": [
+      "blue",
+      "yellow",
+      "red",
+      "green"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "kolo",
+    "features": {
+      "git": true,
+      "directory": true,
+      "svn": true
+    },
+    "colors": [
+      "1",
+      "11",
+      "green",
+      "magenta",
+      "yellow",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "minimal",
+    "features": {
+      "git": true,
+      "mercurial": true,
+      "svn": true
+    },
+    "colors": [
+      "white",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "jispwoso",
+    "features": {
+      "git": true,
+      "username": true,
+      "hostname": true,
+      "directory": true
+    },
+    "colors": [
+      "blue",
+      "yellow",
+      "red",
+      "green"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "crcandy",
+    "features": {
+      "git": true,
+      "time": true,
+      "username": true,
+      "hostname": true,
+      "directory": true
+    },
+    "colors": [
+      "blue",
+      "white",
+      "red",
+      "green"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "awesomepanda",
+    "features": {
+      "git": true,
+      "directory": true,
+      "svn": true
+    },
+    "colors": [
+      "cyan",
+      "green",
+      "yellow",
+      "blue",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "dallas",
+    "features": {
+      "git": true,
+      "ruby": true,
+      "time": true,
+      "username": true,
+      "hostname": true,
+      "directory": true
+    },
+    "colors": [
+      "white",
+      "cyan",
+      "green",
+      "magenta",
+      "yellow",
+      "blue",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "af-magic",
+    "features": {
+      "git": true,
+      "virtualenv": true,
+      "username": true,
+      "hostname": true,
+      "exit_code": true,
+      "directory": true,
+      "mercurial": true
+    },
+    "colors": [
+      "075",
+      "032",
+      "237",
+      "105",
+      "078",
+      "214",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "funky",
+    "features": {
+      "username": true,
+      "hostname": true,
+      "exit_code": true,
+      "directory": true
+    },
+    "colors": [
+      "blue",
+      "red",
+      "green"
+    ],
+    "special_chars": true,
+    "multiline": true
+  },
+  {
+    "name": "geoffgarside",
+    "features": {
+      "git": true,
+      "username": true,
+      "directory": true
+    },
+    "colors": [
+      "yellow",
+      "cyan",
+      "green"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "jreese",
+    "features": {
+      "git": true,
+      "username": true,
+      "hostname": true,
+      "exit_code": true,
+      "directory": true
+    },
+    "colors": [
+      "yellow",
+      "red",
+      "green"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "xiong-chiamiov-plus",
+    "features": {
+      "git": true,
+      "time": true,
+      "username": true,
+      "hostname": true,
+      "directory": true
+    },
+    "colors": [],
+    "special_chars": true,
+    "multiline": true
+  },
+  {
+    "name": "jtriley",
+    "features": {
+      "time": true,
+      "username": true,
+      "hostname": true
+    },
+    "colors": [
+      "white",
+      "cyan",
+      "green",
+      "magenta",
+      "yellow"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "kardan",
+    "features": {
+      "git": true,
+      "hostname": true,
+      "directory": true
+    },
+    "colors": [
+      "yellow"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "norm",
+    "features": {
+      "git": true,
+      "hostname": true,
+      "directory": true,
+      "mercurial": true
+    },
+    "colors": [
+      "blue",
+      "red",
+      "yellow",
+      "green"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "daveverwer",
+    "features": {
+      "git": true,
+      "hostname": true,
+      "directory": true
+    },
+    "colors": [
+      "blue",
+      "red",
+      "green"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "philips",
+    "features": {
+      "git": true,
+      "username": true,
+      "directory": true
+    },
+    "colors": [
+      "blue"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "kiwi",
+    "features": {
+      "git": true,
+      "battery": true,
+      "svn": true
+    },
+    "colors": [
+      "white",
+      "cyan",
+      "green"
+    ],
+    "special_chars": true,
+    "multiline": true
+  },
+  {
+    "name": "strug",
+    "features": {
+      "git": true,
+      "username": true,
+      "hostname": true,
+      "directory": true
+    },
+    "colors": [
+      "red",
+      "yellow",
+      "green"
+    ],
+    "special_chars": true,
+    "multiline": true
+  },
+  {
+    "name": "gianu",
+    "features": {
+      "git": true,
+      "username": true,
+      "hostname": true,
+      "directory": true
+    },
+    "colors": [
+      "white",
+      "cyan",
+      "green",
+      "yellow",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "imajes",
+    "features": {},
+    "colors": [
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "robbyrussell",
+    "features": {
+      "git": true,
+      "directory": true
+    },
+    "colors": [
+      "cyan",
+      "green",
+      "yellow",
+      "blue",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "frisk",
+    "features": {
+      "git": true,
+      "time": true,
+      "username": true,
+      "hostname": true,
+      "directory": true
+    },
+    "colors": [
+      "white",
+      "green",
+      "black",
+      "blue",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "jnrowe",
+    "features": {
+      "git": true,
+      "hostname": true,
+      "exit_code": true
+    },
+    "colors": [
+      "7",
+      "1",
+      "2",
+      "green",
+      "5",
+      "yellow",
+      "blue",
+      "3",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "sammy",
+    "features": {
+      "git": true,
+      "directory": true
+    },
+    "colors": [
+      "white"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "wezm",
+    "features": {
+      "git": true,
+      "exit_code": true,
+      "directory": true
+    },
+    "colors": [
+      "blue",
+      "red",
+      "yellow",
+      "green"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "junkfood",
+    "features": {
+      "git": true,
+      "time": true,
+      "username": true,
+      "hostname": true,
+      "directory": true
+    },
+    "colors": [
+      "white",
+      "cyan",
+      "green",
+      "yellow",
+      "blue",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "re5et",
+    "features": {
+      "git": true,
+      "time": true,
+      "username": true,
+      "hostname": true,
+      "exit_code": true,
+      "directory": true
+    },
+    "colors": [
+      "cyan",
+      "magenta",
+      "yellow",
+      "blue",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "intheloop",
+    "features": {
+      "git": true,
+      "username": true,
+      "hostname": true
+    },
+    "colors": [
+      "cyan",
+      "grey",
+      "magenta",
+      "yellow",
+      "blue",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "maran",
+    "features": {
+      "git": true,
+      "time": true,
+      "username": true,
+      "hostname": true,
+      "directory": true
+    },
+    "colors": [
+      "yellow",
+      "cyan",
+      "green"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "mikeh",
+    "features": {
+      "git": true,
+      "time": true,
+      "username": true,
+      "hostname": true,
+      "directory": true
+    },
+    "colors": [],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "fox",
+    "features": {
+      "git": true,
+      "username": true,
+      "hostname": true,
+      "directory": true
+    },
+    "colors": [
+      "white",
+      "red",
+      "cyan",
+      "green"
+    ],
+    "special_chars": true,
+    "multiline": true
+  },
+  {
+    "name": "lukerandall",
+    "features": {
+      "git": true,
+      "username": true,
+      "hostname": true,
+      "exit_code": true
+    },
+    "colors": [
+      "blue",
+      "yellow",
+      "red",
+      "green"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "duellj",
+    "features": {
+      "time": true,
+      "username": true,
+      "hostname": true,
+      "directory": true
+    },
+    "colors": [],
+    "special_chars": true,
+    "multiline": true,
+    "right_prompt": true
+  },
+  {
+    "name": "nebirhos",
+    "features": {
+      "git": true,
+      "ruby": true,
+      "hostname": true,
+      "directory": true
+    },
+    "colors": [
+      "cyan",
+      "green",
+      "yellow",
+      "blue",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "dpoggi",
+    "features": {
+      "git": true,
+      "username": true,
+      "hostname": true,
+      "exit_code": true,
+      "directory": true
+    },
+    "colors": [
+      "cyan",
+      "green",
+      "magenta",
+      "yellow",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "tjkirch_mod",
+    "features": {
+      "git": true,
+      "username": true,
+      "hostname": true,
+      "directory": true
+    },
+    "colors": [
+      "green",
+      "magenta",
+      "yellow",
+      "blue",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "sunaku",
+    "features": {
+      "git": true,
+      "exit_code": true,
+      "directory": true
+    },
+    "colors": [
+      "cyan",
+      "green",
+      "magenta",
+      "yellow",
+      "blue",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "rkj-repos",
+    "features": {
+      "git": true,
+      "time": true,
+      "username": true,
+      "hostname": true,
+      "exit_code": true,
+      "directory": true,
+      "mercurial": true
+    },
+    "colors": [
+      "cyan",
+      "green",
+      "magenta",
+      "black",
+      "yellow",
+      "default",
+      "blue",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": true
+  },
+  {
+    "name": "miloshadzic",
+    "features": {
+      "git": true
+    },
+    "colors": [
+      "red",
+      "yellow",
+      "cyan",
+      "green"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "tonotdo",
+    "features": {
+      "git": true,
+      "username": true
+    },
+    "colors": [
+      "blue",
+      "yellow"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "blinks",
+    "features": {
+      "git": true,
+      "username": true,
+      "hostname": true,
+      "directory": true
+    },
+    "colors": [
+      "cyan",
+      "green",
+      "yellow",
+      "blue",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "terminalparty",
+    "features": {
+      "git": true,
+      "hostname": true,
+      "directory": true
+    },
+    "colors": [
+      "white",
+      "green",
+      "yellow",
+      "blue",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "dst",
+    "features": {
+      "git": true,
+      "username": true,
+      "hostname": true,
+      "directory": true
+    },
+    "colors": [
+      "green",
+      "magenta",
+      "yellow",
+      "blue",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "amuse",
+    "features": {
+      "git": true,
+      "virtualenv": true,
+      "ruby": true,
+      "directory": true
+    },
+    "colors": [
+      "magenta",
+      "red",
+      "green"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "powerline": true,
+    "right_prompt": true
+  },
+  {
+    "name": "avit",
+    "features": {
+      "git": true,
+      "ruby": true,
+      "time": true,
+      "username": true,
+      "hostname": true
+    },
+    "colors": [
+      "white",
+      "cyan",
+      "grey",
+      "green",
+      "yellow",
+      "blue",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "crunch",
+    "features": {
+      "git": true,
+      "ruby": true,
+      "time": true,
+      "directory": true
+    },
+    "colors": [
+      "white",
+      "cyan",
+      "green",
+      "magenta",
+      "yellow",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "michelebologna",
+    "features": {
+      "git": true,
+      "username": true,
+      "hostname": true,
+      "directory": true,
+      "jobs": true
+    },
+    "colors": [
+      "cyan",
+      "green",
+      "magenta",
+      "yellow",
+      "blue",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "obraun",
+    "features": {
+      "git": true,
+      "time": true,
+      "username": true,
+      "hostname": true,
+      "exit_code": true
+    },
+    "colors": [
+      "yellow",
+      "red",
+      "green"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "bureau",
+    "features": {
+      "git": true,
+      "node": true,
+      "username": true,
+      "hostname": true,
+      "directory": true
+    },
+    "colors": [
+      "white",
+      "cyan",
+      "green",
+      "magenta",
+      "yellow",
+      "blue",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "linuxonly",
+    "features": {
+      "git": true,
+      "username": true,
+      "hostname": true,
+      "exit_code": true,
+      "directory": true
+    },
+    "colors": [
+      "5",
+      "3",
+      "2",
+      "1"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "frontcube",
+    "features": {
+      "git": true,
+      "ruby": true,
+      "directory": true
+    },
+    "colors": [
+      "gray",
+      "blue",
+      "red",
+      "green"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "macovsky-ruby",
+    "features": {
+      "git": true,
+      "ruby": true,
+      "exit_code": true,
+      "directory": true
+    },
+    "colors": [
+      "yellow",
+      "red",
+      "green"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "Soliah",
+    "features": {
+      "git": true,
+      "ruby": true,
+      "time": true,
+      "username": true,
+      "hostname": true,
+      "directory": true
+    },
+    "colors": [
+      "white",
+      "cyan",
+      "green",
+      "magenta",
+      "yellow",
+      "blue",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "apple",
+    "features": {
+      "git": true,
+      "directory": true,
+      "svn": true
+    },
+    "colors": [
+      "1",
+      "2",
+      "magenta",
+      "5",
+      "yellow",
+      "3",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "refined",
+    "features": {
+      "git": true,
+      "time": true,
+      "username": true,
+      "hostname": true,
+      "directory": true
+    },
+    "colors": [
+      "magenta",
+      "8",
+      "yellow",
+      "blue",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "simonoff",
+    "features": {
+      "git": true,
+      "ruby": true,
+      "username": true,
+      "hostname": true,
+      "exit_code": true,
+      "directory": true
+    },
+    "colors": [],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "flazz",
+    "features": {
+      "git": true,
+      "username": true,
+      "hostname": true,
+      "exit_code": true
+    },
+    "colors": [
+      "020",
+      "cyan",
+      "green",
+      "magenta",
+      "blue",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "steeef",
+    "features": {
+      "git": true,
+      "virtualenv": true,
+      "time": true,
+      "username": true,
+      "hostname": true,
+      "directory": true,
+      "svn": true
+    },
+    "colors": [
+      "cyan",
+      "161",
+      "118",
+      "166",
+      "81",
+      "magenta",
+      "135",
+      "green",
+      "yellow",
+      "blue",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "mh",
+    "features": {
+      "git": true,
+      "username": true,
+      "directory": true
+    },
+    "colors": [
+      "gray",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "macovsky",
+    "features": {
+      "git": true,
+      "ruby": true,
+      "exit_code": true,
+      "directory": true
+    },
+    "colors": [
+      "yellow",
+      "red",
+      "green"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "agnoster",
+    "features": {
+      "git": true,
+      "virtualenv": true,
+      "username": true,
+      "hostname": true,
+      "exit_code": true,
+      "directory": true,
+      "jobs": true,
+      "aws": true,
+      "terraform": true,
+      "mercurial": true
+    },
+    "colors": [],
+    "special_chars": true,
+    "multiline": false,
+    "powerline": true
+  },
+  {
+    "name": "kphoen",
+    "features": {
+      "git": true,
+      "username": true,
+      "hostname": true,
+      "exit_code": true,
+      "directory": true
+    },
+    "colors": [
+      "cyan",
+      "green",
+      "magenta",
+      "yellow",
+      "blue",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "theunraveler",
+    "features": {
+      "git": true,
+      "directory": true
+    },
+    "colors": [
+      "cyan",
+      "grey",
+      "magenta",
+      "yellow",
+      "blue",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "josh",
+    "features": {
+      "git": true,
+      "ruby": true,
+      "username": true,
+      "hostname": true,
+      "directory": true
+    },
+    "colors": [
+      "red",
+      "yellow",
+      "green"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "half-life",
+    "features": {
+      "git": true,
+      "virtualenv": true,
+      "ruby": true,
+      "time": true,
+      "username": true,
+      "directory": true,
+      "svn": true
+    },
+    "colors": [
+      "cyan",
+      "161",
+      "118",
+      "166",
+      "81",
+      "magenta",
+      "135",
+      "green",
+      "yellow",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "gentoo",
+    "features": {
+      "git": true,
+      "username": true,
+      "hostname": true,
+      "directory": true,
+      "svn": true
+    },
+    "colors": [
+      "1",
+      "2",
+      "green",
+      "5",
+      "yellow",
+      "blue",
+      "3",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "fino",
+    "features": {
+      "git": true,
+      "virtualenv": true,
+      "ruby": true,
+      "username": true,
+      "hostname": true,
+      "directory": true
+    },
+    "colors": [
+      "040",
+      "243",
+      "202",
+      "033",
+      "239",
+      "255",
+      "226"
+    ],
+    "special_chars": true,
+    "multiline": true
+  },
+  {
+    "name": "alanpeabody",
+    "features": {
+      "git": true,
+      "ruby": true,
+      "username": true,
+      "hostname": true,
+      "exit_code": true,
+      "directory": true
+    },
+    "colors": [
+      "cyan",
+      "green",
+      "magenta",
+      "yellow",
+      "blue",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "risto",
+    "features": {
+      "git": true,
+      "username": true,
+      "hostname": true
+    },
+    "colors": [
+      "blue",
+      "red",
+      "green"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "nanotech",
+    "features": {
+      "git": true,
+      "time": true,
+      "hostname": true
+    },
+    "colors": [
+      "blue",
+      "red",
+      "yellow",
+      "green"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "superjarin",
+    "features": {
+      "git": true,
+      "ruby": true,
+      "directory": true
+    },
+    "colors": [
+      "white",
+      "cyan",
+      "magenta",
+      "yellow",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "muse",
+    "features": {
+      "git": true,
+      "virtualenv": true,
+      "directory": true
+    },
+    "colors": [
+      "118",
+      "082",
+      "220",
+      "190",
+      "077",
+      "166",
+      "012",
+      "117",
+      "133",
+      "160"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "darkblood",
+    "features": {
+      "git": true,
+      "username": true,
+      "hostname": true,
+      "exit_code": true,
+      "directory": true
+    },
+    "colors": [
+      "white",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": true
+  },
+  {
+    "name": "mgutz",
+    "features": {
+      "git": true
+    },
+    "colors": [
+      "magenta",
+      "yellow"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "gallois",
+    "features": {
+      "git": true,
+      "node": true,
+      "time": true,
+      "username": true,
+      "exit_code": true,
+      "directory": true,
+      "mercurial": true
+    },
+    "colors": [
+      "cyan",
+      "green",
+      "magenta",
+      "yellow",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "sporty_256",
+    "features": {
+      "git": true,
+      "username": true,
+      "hostname": true,
+      "directory": true
+    },
+    "colors": [
+      "208",
+      "154",
+      "white",
+      "039",
+      "green",
+      "124",
+      "blue",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "evan",
+    "features": {
+      "hostname": true
+    },
+    "colors": [],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "pygmalion-virtualenv",
+    "features": {
+      "git": true,
+      "virtualenv": true,
+      "username": true,
+      "hostname": true
+    },
+    "colors": [
+      "cyan",
+      "green",
+      "magenta",
+      "yellow",
+      "blue",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "fletcherm",
+    "features": {
+      "git": true,
+      "username": true
+    },
+    "colors": [
+      "blue",
+      "yellow"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "suvash",
+    "features": {
+      "git": true,
+      "virtualenv": true,
+      "ruby": true,
+      "username": true,
+      "hostname": true,
+      "directory": true
+    },
+    "colors": [
+      "magenta",
+      "red",
+      "yellow",
+      "green"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "mira",
+    "features": {
+      "git": true,
+      "ruby": true,
+      "node": true,
+      "username": true,
+      "hostname": true,
+      "exit_code": true,
+      "directory": true
+    },
+    "colors": [
+      "blue",
+      "yellow",
+      "red",
+      "green"
+    ],
+    "special_chars": true,
+    "multiline": true,
+    "right_prompt": true
+  },
+  {
+    "name": "gnzh",
+    "features": {
+      "git": true,
+      "virtualenv": true,
+      "ruby": true,
+      "username": true,
+      "hostname": true,
+      "exit_code": true,
+      "directory": true
+    },
+    "colors": [
+      "cyan",
+      "green",
+      "yellow",
+      "blue",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": true,
+    "right_prompt": true
+  },
+  {
+    "name": "wuffers",
+    "features": {
+      "git": true,
+      "ruby": true,
+      "directory": true
+    },
+    "colors": [
+      "blue",
+      "red",
+      "cyan",
+      "green"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "takashiyoshida",
+    "features": {
+      "git": true,
+      "username": true,
+      "hostname": true,
+      "directory": true
+    },
+    "colors": [
+      "white",
+      "cyan",
+      "green",
+      "magenta",
+      "yellow"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "sunrise",
+    "features": {
+      "git": true,
+      "username": true,
+      "exit_code": true
+    },
+    "colors": [],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "essembeh",
+    "features": {
+      "git": true,
+      "username": true,
+      "hostname": true,
+      "exit_code": true,
+      "directory": true,
+      "docker": true
+    },
+    "colors": [
+      "red",
+      "yellow",
+      "cyan"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "bira",
+    "features": {
+      "git": true,
+      "virtualenv": true,
+      "ruby": true,
+      "username": true,
+      "hostname": true,
+      "exit_code": true,
+      "directory": true,
+      "kubernetes": true,
+      "mercurial": true
+    },
+    "colors": [
+      "blue",
+      "yellow",
+      "red",
+      "green"
+    ],
+    "special_chars": true,
+    "multiline": true,
+    "right_prompt": true
+  },
+  {
+    "name": "clean",
+    "features": {
+      "git": true,
+      "username": true,
+      "directory": true
+    },
+    "colors": [
+      "blue",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "kafeitu",
+    "features": {
+      "git": true,
+      "username": true,
+      "hostname": true,
+      "directory": true
+    },
+    "colors": [
+      "cyan",
+      "green",
+      "yellow",
+      "blue",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "rkj",
+    "features": {
+      "time": true,
+      "username": true,
+      "hostname": true,
+      "exit_code": true,
+      "directory": true
+    },
+    "colors": [],
+    "special_chars": true,
+    "multiline": true
+  },
+  {
+    "name": "dieter",
+    "features": {
+      "git": true,
+      "time": true,
+      "username": true,
+      "hostname": true,
+      "exit_code": true,
+      "directory": true
+    },
+    "colors": [
+      "blue",
+      "yellow",
+      "red",
+      "green"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "adben",
+    "features": {
+      "git": true,
+      "time": true,
+      "username": true,
+      "hostname": true,
+      "directory": true,
+      "svn": true
+    },
+    "colors": [],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "arrow",
+    "features": {
+      "git": true,
+      "directory": true
+    },
+    "colors": [],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "itchy",
+    "features": {
+      "git": true,
+      "ruby": true,
+      "username": true,
+      "hostname": true,
+      "directory": true
+    },
+    "colors": [
+      "white",
+      "cyan",
+      "green",
+      "yellow",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "wezm+",
+    "features": {
+      "git": true,
+      "username": true,
+      "hostname": true,
+      "exit_code": true,
+      "directory": true
+    },
+    "colors": [
+      "blue",
+      "red",
+      "yellow",
+      "green"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "emotty",
+    "features": {
+      "git": true,
+      "username": true,
+      "hostname": true,
+      "exit_code": true,
+      "directory": true,
+      "svn": true
+    },
+    "colors": [
+      "001",
+      "white",
+      "003",
+      "002",
+      "014",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "sonicradish",
+    "features": {
+      "git": true,
+      "hostname": true,
+      "exit_code": true,
+      "directory": true
+    },
+    "colors": [
+      "208",
+      "103",
+      "124",
+      "111",
+      "148",
+      "red",
+      "242"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "gozilla",
+    "features": {
+      "git": true,
+      "directory": true
+    },
+    "colors": [
+      "cyan",
+      "grey",
+      "green",
+      "magenta",
+      "yellow",
+      "blue",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "simple",
+    "features": {
+      "git": true,
+      "directory": true
+    },
+    "colors": [
+      "blue",
+      "red",
+      "green"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "rgm",
+    "features": {
+      "git": true,
+      "username": true,
+      "hostname": true,
+      "exit_code": true,
+      "directory": true
+    },
+    "colors": [
+      "blue",
+      "red",
+      "cyan"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "random",
+    "features": {
+      "time": true,
+      "username": true
+    },
+    "colors": [],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "sorin",
+    "features": {
+      "git": true,
+      "directory": true
+    },
+    "colors": [
+      "cyan",
+      "green",
+      "magenta",
+      "yellow",
+      "blue",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "garyblessington",
+    "features": {
+      "git": true,
+      "directory": true
+    },
+    "colors": [
+      "blue",
+      "red",
+      "cyan"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "fino-time",
+    "features": {
+      "git": true,
+      "virtualenv": true,
+      "ruby": true,
+      "time": true,
+      "username": true,
+      "hostname": true,
+      "directory": true
+    },
+    "colors": [
+      "040",
+      "243",
+      "202",
+      "033",
+      "239",
+      "226"
+    ],
+    "special_chars": true,
+    "multiline": true
+  },
+  {
+    "name": "gallifrey",
+    "features": {
+      "git": true,
+      "hostname": true,
+      "exit_code": true
+    },
+    "colors": [
+      "yellow",
+      "red",
+      "green"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "edvardm",
+    "features": {
+      "git": true,
+      "directory": true
+    },
+    "colors": [
+      "white",
+      "green",
+      "yellow",
+      "blue",
+      "red"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "murilasso",
+    "features": {
+      "git": true,
+      "ruby": true,
+      "username": true,
+      "hostname": true,
+      "exit_code": true,
+      "directory": true
+    },
+    "colors": [
+      "blue",
+      "red",
+      "green"
+    ],
+    "special_chars": true,
+    "multiline": false,
+    "right_prompt": true
+  },
+  {
+    "name": "dstufft",
+    "features": {
+      "git": true,
+      "virtualenv": true,
+      "username": true,
+      "hostname": true,
+      "directory": true
+    },
+    "colors": [
+      "magenta",
+      "yellow",
+      "green"
+    ],
+    "special_chars": true,
+    "multiline": false
+  },
+  {
+    "name": "cypher",
+    "features": {
+      "hostname": true,
+      "exit_code": true
+    },
+    "colors": [
+      "blue",
+      "red",
+      "green"
+    ],
+    "special_chars": true,
+    "multiline": false
+  }
+]
